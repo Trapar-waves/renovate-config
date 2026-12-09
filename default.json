@@ -1,7 +1,9 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": "Trapar-waves template repos — shared Renovate preset",
-  "extends": ["config:best-practices"],
+  "extends": [
+    "config:best-practices"
+  ],
   "ignorePresets": [
     ":pinDevDependencies",
     "helpers:pinGitHubActionDigests",
@@ -13,8 +15,11 @@
   "internalChecksFilter": "flexible",
   "packageRules": [
     {
-      "description": "pnpm tool version is bumped manually. Renovate pins it through pnpm/action-setup's version input, which only exists in workflow files, and dependency PRs touching workflow files are not auto-mergeable here",
-      "matchPackageNames": ["pnpm"],
+      "description": "Tool versions for CI (pnpm, node) are bumped manually: Renovate only finds them in workflow files (pnpm/action-setup version input, setup-node node-version), and dependency PRs touching workflow files are not auto-mergeable here",
+      "matchPackageNames": [
+        "pnpm",
+        "node"
+      ],
       "enabled": false
     },
     {
@@ -30,12 +35,17 @@
     {
       "description": "Group Rsbuild toolchain",
       "groupName": "rsbuild",
-      "matchPackageNames": ["/@rsbuild/*/", "/@rsdoctor/*/"]
+      "matchPackageNames": [
+        "/@rsbuild/*/",
+        "/@rsdoctor/*/"
+      ]
     },
     {
       "description": "Group internal Trapar-waves packages",
       "groupName": "trapar-waves templates",
-      "matchPackageNames": ["/@trapar-waves/*/"]
+      "matchPackageNames": [
+        "/@trapar-waves/*/"
+      ]
     }
   ]
 }
