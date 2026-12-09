@@ -13,6 +13,11 @@
   "internalChecksFilter": "flexible",
   "packageRules": [
     {
+      "description": "pnpm tool version is bumped manually. Renovate pins it through pnpm/action-setup's version input, which only exists in workflow files, and dependency PRs touching workflow files are not auto-mergeable here",
+      "matchPackageNames": ["pnpm"],
+      "enabled": false
+    },
+    {
       "description": "Group React runtime and types",
       "groupName": "react",
       "matchPackageNames": [
