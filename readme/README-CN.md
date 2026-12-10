@@ -24,11 +24,13 @@ Renovate 会加载本仓库根目录的 [`default.json`](../default.json)。
 
 ## 策略摘要
 
-- 基于 `config:best-practices`（Actions digest 固定、每周 lockfile 维护等）
-- `minimumReleaseAge`: 1 天，`internalChecksFilter`: strict
+- 基于 `config:best-practices`（每周 lockfile 维护、changelog 链接、replacements 等）
+- `minimumReleaseAge`: 1 天，`internalChecksFilter`: flexible
 - `rangeStrategy`: bump
 - 分组：React、Rsbuild、`@trapar-waves/*`
-- Major 更新需在 Dependency Dashboard 中审批后才会开 PR
+- 不使用 Renovate 自动合并：PR 开出后交由审查
+- 由本工作区的定时任务合并（`.claude/skills/workspace-pr-sync`，Orca automation `renovate-pr-sync`）：只合并机器人提交的非 major PR；冲突、草稿与无法归类的更新类型一律跳过并记录到 `.merge-results.json`
+- Major 更新始终由人工合并
 
 ## 本地校验
 

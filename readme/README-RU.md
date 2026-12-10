@@ -24,11 +24,13 @@ Renovate загружает [`default.json`](../default.json) из корня э
 
 ## Кратко о политике
 
-- На базе `config:best-practices` (фиксация digest для Actions, еженедельное обслуживание lockfile и др.)
-- `minimumReleaseAge`: 1 день, `internalChecksFilter`: strict
+- На базе `config:best-practices` (еженедельное обслуживание lockfile, ссылки на changelog, replacements и др.)
+- `minimumReleaseAge`: 1 день, `internalChecksFilter`: flexible
 - `rangeStrategy`: bump
 - Группировка: React, Rsbuild, `@trapar-waves/*`
-- Major-обновления требуют одобрения в Dependency Dashboard перед созданием PR
+- Автомерж Renovate не используется: PR создаются и ждут проверки
+- Их сливает плановая задача этого воркспейса (`.claude/skills/workspace-pr-sync`, Orca automation `renovate-pr-sync`): только ботовые PR с non-major обновлениями; конфликты, черновики и неклассифицированные типы пропускаются и попадают в `.merge-results.json`
+- Major-обновления всегда сливаются вручную
 
 ## Локальная проверка
 

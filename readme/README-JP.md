@@ -24,11 +24,13 @@ Renovate は本リポジトリルートの [`default.json`](../default.json) を
 
 ## ポリシー概要
 
-- `config:best-practices` をベース（Actions digest の固定、週次 lockfile メンテナンスなど）
-- `minimumReleaseAge`: 1 日、`internalChecksFilter`: strict
+- `config:best-practices` をベース（週次 lockfile メンテナンス、changelog リンク、replacements など）
+- `minimumReleaseAge`: 1 日、`internalChecksFilter`: flexible
 - `rangeStrategy`: bump
 - グループ化: React、Rsbuild、`@trapar-waves/*`
-- Major 更新は Dependency Dashboard での承認後に PR が作成されます
+- Renovate の自動マージは使いません。PR は作成され、レビュー待ちになります
+- 本ワークスペースのスケジュールタスクがマージします（`.claude/skills/workspace-pr-sync`、Orca automation `renovate-pr-sync`）。対象はボット作成の非 major PR のみで、コンフリクト・ドラフト・判定不能な更新タイプはスキップして `.merge-results.json` に記録します
+- Major 更新は常に人間がマージします
 
 ## ローカル検証
 

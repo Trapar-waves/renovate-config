@@ -24,11 +24,13 @@ Renovate loads [`default.json`](./default.json) from the root of this repository
 
 ## Policy summary
 
-- Based on `config:best-practices` (Actions digest pinning, weekly lockfile maintenance, and more)
-- `minimumReleaseAge`: 1 day, `internalChecksFilter`: strict
+- Based on `config:best-practices` (weekly lockfile maintenance, changelog links, replacements, and more)
+- `minimumReleaseAge`: 1 day, `internalChecksFilter`: flexible
 - `rangeStrategy`: bump
 - Grouped updates: React, Rsbuild, `@trapar-waves/*`
-- Major updates require approval in the Dependency Dashboard before a PR is opened
+- No Renovate automerge: PRs are opened and left for review
+- This workspace merges them on a schedule (`.claude/skills/workspace-pr-sync` run by the Orca automation `renovate-pr-sync`): bot-authored non-major PRs only; conflicts, drafts and unclassified update types are skipped and reported in `.merge-results.json`
+- Major updates are always merged by a human
 
 ## Local validation
 
