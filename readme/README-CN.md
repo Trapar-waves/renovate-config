@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # Trapar-waves Renovate Config
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Trapar-waves/renovate-config)
@@ -7,7 +11,7 @@
 
 [English](../README.md) | [日本語](./README-JP.md) | [Русский язык](./README-RU.md)
 
-> [Trapar-waves](https://github.com/Trapar-waves) 组织模板仓库的 Renovate 共享 preset，单一来源维护依赖更新策略。
+> Trapar Waves 各仓库共用的 Renovate preset。
 
 ## 使用方式
 
@@ -46,3 +50,18 @@ npx --yes -p renovate renovate-config-validator default.json
 ## 版本
 
 可选通过 tag 钉版本，例如：`github>Trapar-waves/renovate-config#v1.0.0`。
+
+## License
+
+MIT License © 2025 Trapar Waves
+
+## 🔗 链接
+
+- **仓库：** https://github.com/Trapar-waves/renovate-config
+- **问题：** https://github.com/Trapar-waves/renovate-config/issues
+- **网站：** https://trapar-waves.github.io/website/
+- **文档：** https://trapar-waves.github.io/website/docs/
+
+---
+
+名字取自《交响诗篇》中的 trapar 波——我们只是造一些能乘上它们的模板。

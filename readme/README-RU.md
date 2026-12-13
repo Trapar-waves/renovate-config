@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # Trapar-waves Renovate Config
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Trapar-waves/renovate-config)
@@ -7,7 +11,7 @@
 
 [English](../README.md) | [中文](./README-CN.md) | [日本語](./README-JP.md)
 
-> Общий Renovate preset для шаблонных репозиториев организации [Trapar-waves](https://github.com/Trapar-waves)—единый источник политик обновления зависимостей.
+> Общий Renovate preset для репозиториев Trapar Waves.
 
 ## Использование
 
@@ -46,3 +50,18 @@ npx --yes -p renovate renovate-config-validator default.json
 ## Версионирование
 
 Можно закрепить тег, например: `github>Trapar-waves/renovate-config#v1.0.0`.
+
+## License
+
+MIT License © 2025 Trapar Waves
+
+## 🔗 Ссылки
+
+- **Репозиторий:** https://github.com/Trapar-waves/renovate-config
+- **Проблемы:** https://github.com/Trapar-waves/renovate-config/issues
+- **Сайт:** https://trapar-waves.github.io/website/
+- **Документация:** https://trapar-waves.github.io/website/docs/
+
+---
+
+Название вдохновлено волнами трапар из «Эврики 7» — мы просто делаем шаблоны, которые на них катаются.

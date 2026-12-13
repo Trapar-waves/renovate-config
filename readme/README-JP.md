@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # Trapar-waves Renovate Config
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Trapar-waves/renovate-config)
@@ -7,7 +11,7 @@
 
 [English](../README.md) | [中文](./README-CN.md) | [Русский язык](./README-RU.md)
 
-> [Trapar-waves](https://github.com/Trapar-waves) 組織のテンプレートリポジトリ向け Renovate 共有 preset。依存関係の更新ポリシーを一元管理します。
+> Trapar Waves 各リポジトリ共通の Renovate preset。
 
 ## 使い方
 
@@ -46,3 +50,18 @@ npx --yes -p renovate renovate-config-validator default.json
 ## バージョン固定
 
 タグでバージョンを固定できます。例: `github>Trapar-waves/renovate-config#v1.0.0`
+
+## License
+
+MIT License © 2025 Trapar Waves
+
+## 🔗 リンク
+
+- **リポジトリ：** https://github.com/Trapar-waves/renovate-config
+- **イシュー：** https://github.com/Trapar-waves/renovate-config/issues
+- **ウェブサイト：** https://trapar-waves.github.io/website/
+- **ドキュメント：** https://trapar-waves.github.io/website/docs/
+
+---
+
+名前は『エウレカセブン』のトラパー・ウェイヴに由来しています。

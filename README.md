@@ -1,17 +1,19 @@
+<p align="center">
+  <img src="assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # Trapar-waves Renovate Config
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Trapar-waves/renovate-config)
 ![Renovate](https://img.shields.io/badge/renovate-enabled-blue)
 
----
-
 [中文](./readme/README-CN.md) | [日本語](./readme/README-JP.md) | [Русский язык](./readme/README-RU.md)
 
-> Organization-wide Renovate preset for [Trapar-waves](https://github.com/Trapar-waves) template repositories—a single source of truth for dependency update policies.
+> Shared Renovate preset for Trapar Waves repositories.
 
 ## Usage
 
-In each template repository’s `renovate.json`:
+In each repository's `renovate.json`:
 
 ```json
 {
@@ -46,3 +48,18 @@ npx --yes -p renovate renovate-config-validator default.json
 ## Versioning
 
 You can pin a release tag, for example: `github>Trapar-waves/renovate-config#v1.0.0`.
+
+## License
+
+MIT License © 2025 Trapar Waves
+
+## 🔗 Links
+
+- **Repository:** https://github.com/Trapar-waves/renovate-config
+- **Issues:** https://github.com/Trapar-waves/renovate-config/issues
+- **Website:** https://trapar-waves.github.io/website/
+- **Docs:** https://trapar-waves.github.io/website/docs/
+
+---
+
+Named after the trapar waves of Eureka Seven — we just build templates that ride them.
